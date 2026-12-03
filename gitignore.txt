@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pt
+.DS_Store
+assets/
+outputs/
+Smart_Surveillance_CV_Project-main.zip
+surveillance_outputs.zip
